@@ -46,7 +46,7 @@ int main() {
     if (!coViTri) {
         printf("Khong co");
     }
-    printf("\n");
+    printf("\n"); 
 
     return 0;
 }
