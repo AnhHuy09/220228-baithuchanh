@@ -34,6 +34,6 @@ int main() {
     printf("\n- %s", toanam ? "Mang toan am" : "Mang khong toan am");
     printf("\n- %s\n", tontaikhong ? "Mang ton tai gia tri 0" : "Mang khong ton tai gia tri 0");
     
-    return 0;
+    return 0; 
 }
 
