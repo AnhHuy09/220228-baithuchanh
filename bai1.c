@@ -44,4 +44,5 @@ int main() {
     printf("So phan tu am la: %d\n", demam);
     printf("So phan tu la so 0 la: %d\n", demkhong);
     return 0;
-}
+} 
+
