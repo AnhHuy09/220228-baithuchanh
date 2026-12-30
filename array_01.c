@@ -19,7 +19,7 @@ int main()
 		 printf("\nGia tri tai vi tri 1: %d", a[1]);
 		 
 		 printf("%d", a[i]);
-		
+		 
 	}
 	
 	return 0;
